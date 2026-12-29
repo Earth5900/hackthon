@@ -1,0 +1,100 @@
+:root {
+  --smg-navy: #0f172a;
+  --smg-navy-light: #1e293b;
+  --smg-amber: #f59e0b;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.smg-topbar {
+  background-color: var(--smg-navy);
+  border-bottom: 1px solid #334155;
+}
+
+.smg-badge-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: var(--smg-amber);
+  color: var(--smg-navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.smg-sidebar {
+  width: 255px;
+  min-height: calc(100vh - 56px);
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+}
+
+.smg-sidebar .nav-link {
+  color: #334155;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.smg-sidebar .nav-link:hover {
+  background-color: #f1f5f9;
+  color: var(--smg-navy);
+}
+
+.smg-sidebar .nav-link.active {
+  background-color: var(--smg-navy);
+  color: #ffffff;
+}
+
+.smg-sidebar .nav-link.active .phase-pill {
+  background-color: #334155;
+  color: #e2e8f0;
+}
+
+.phase-pill {
+  font-size: 0.65rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  background-color: #e2e8f0;
+  color: #475569;
+}
+
+.smg-mobile-nav {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  height: 60px;
+}
+
+.smg-mobile-nav a {
+  color: #64748b;
+  font-size: 0.68rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.smg-mobile-nav a.active {
+  color: var(--smg-navy);
+  font-weight: 700;
+}
+
+.login-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #0f172a 100%);
+}
+
+@media (max-width: 767.98px) {
+  .smg-main {
+    padding-bottom: 76px !important;
+  }
+}
